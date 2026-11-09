@@ -17,6 +17,12 @@ Le programme :
 * compare les temps des deux équipes ;
 * affiche l'équipe gagnante.
 
+## Démonstration
+Cette vidéo présente le fonctionnement du jeu de détection d'objets :
+
+https://github.com/user-attachments/assets/e5e41a3a-f184-4ff8-912d-6d1e720a7aed
+
+
 ## Technologies utilisées
 
 * **Python 3**
